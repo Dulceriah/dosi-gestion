@@ -1,0 +1,13 @@
+DOSI · Gestión de ventas — paquete PWA
+
+Este paquete está preparado para publicarse en un hosting HTTPS y luego instalarse desde Chrome en Android.
+
+IMPORTANTE: abrir index.html directamente desde el teléfono no instala una PWA. Debe publicarse primero en una dirección HTTPS.
+
+Pasos tras publicar:
+1. Abre la dirección HTTPS en Google Chrome en Android.
+2. Pulsa el menú ⋮.
+3. Elige “Instalar aplicación” o “Agregar a pantalla principal”.
+4. Confirma. Aparecerá el ícono DOSI en el escritorio.
+
+Los datos se guardan localmente en el navegador del dispositivo. Usa la sección Respaldo de datos para exportar copias periódicas. Si borras los datos del navegador, puedes perder la información no respaldada.
